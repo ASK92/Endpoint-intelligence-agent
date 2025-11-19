@@ -1,0 +1,29 @@
+# Dashboard API requirements
+# Production deployment dependencies
+
+# Core agent requirements
+-r requirements.txt
+-r requirements-coordinator.txt
+
+# Database
+asyncpg>=0.29.0
+sqlalchemy>=2.0.0
+
+# Authentication & Security
+PyJWT>=2.8.0
+pyotp>=2.9.0
+qrcode>=7.4.0
+
+# Additional FastAPI dependencies
+slowapi>=0.1.9
+python-multipart>=0.0.6
+
+# Redis
+redis>=5.0.0
+aioredis>=2.0.1
+
+# Monitoring
+prometheus-client>=0.19.0
+
+# Misc
+python-dateutil>=2.8.2

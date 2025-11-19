@@ -1,0 +1,136 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: dashboard-api
+  namespace: anomaly-dashboard
+  labels:
+    app: dashboard-api
+spec:
+  replicas: 3
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 1
+      maxSurge: 1
+  selector:
+    matchLabels:
+      app: dashboard-api
+  template:
+    metadata:
+      labels:
+        app: dashboard-api
+        version: v1.0.0
+    spec:
+      serviceAccountName: dashboard-api-sa
+      
+      # Security Context
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        fsGroup: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      
+      containers:
+      - name: api
+        image: your-registry/dashboard-api:1.0.0
+        imagePullPolicy: Always
+        
+        ports:
+        - name: https
+          containerPort: 8000
+          protocol: TCP
+        
+        # Security Context
+        securityContext:
+          allowPrivilegeEscalation: false
+          readOnlyRootFilesystem: true
+          capabilities:
+            drop:
+            - ALL
+        
+        # Resource Limits
+        resources:
+          requests:
+            memory: "512Mi"
+            cpu: "500m"
+          limits:
+            memory: "2Gi"
+            cpu: "2000m"
+        
+        # Health Checks
+        livenessProbe:
+          httpGet:
+            path: /api/v1/health
+            port: 8000
+            scheme: HTTPS
+          initialDelaySeconds: 30
+          periodSeconds: 10
+          timeoutSeconds: 5
+          failureThreshold: 3
+        
+        readinessProbe:
+          httpGet:
+            path: /api/v1/health
+            port: 8000
+            scheme: HTTPS
+          initialDelaySeconds: 10
+          periodSeconds: 5
+          timeoutSeconds: 3
+          failureThreshold: 2
+        
+        # Environment Variables
+        env:
+        - name: DATABASE_URL
+          valueFrom:
+            secretKeyRef:
+              name: dashboard-secrets
+              key: database-url
+        
+        - name: REDIS_URL
+          valueFrom:
+            secretKeyRef:
+              name: dashboard-secrets
+              key: redis-url
+        
+        - name: JWT_SECRET
+          valueFrom:
+            secretKeyRef:
+              name: dashboard-secrets
+              key: jwt-secret
+        
+        - name: MASTER_ENCRYPTION_KEY
+          valueFrom:
+            secretKeyRef:
+              name: dashboard-secrets
+              key: master-key
+        
+        # Volume Mounts
+        volumeMounts:
+        - name: tmp
+          mountPath: /tmp
+        - name: tls-certs
+          mountPath: /etc/tls
+          readOnly: true
+      
+      volumes:
+      - name: tmp
+        emptyDir: {}
+      - name: tls-certs
+        secret:
+          secretName: dashboard-tls
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: dashboard-api-service
+  namespace: anomaly-dashboard
+spec:
+  type: ClusterIP
+  selector:
+    app: dashboard-api
+  ports:
+  - name: https
+    port: 443
+    targetPort: 8000
+    protocol: TCP

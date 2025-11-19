@@ -1,0 +1,66 @@
+# Production Security Configuration
+security:
+  # Cryptographic Settings
+  enable_ed25519_signing: true
+  enable_event_attestation: true
+  enable_merkle_trees: true
+  encrypt_local_storage: true
+  use_hardware_keys: false  # Set to true with HSM integration
+  aes_key_size: 256
+  pbkdf2_iterations: 600000  # Increased for production
+  
+  # Network Security
+  enforce_mtls: true
+  tls_minimum_version: "TLSv1.3"
+  enable_certificate_pinning: true
+  certificate_fingerprint: ""  # Set with production coordinator
+  
+  # Authentication
+  jwt_expiry_minutes: 5
+  jwt_algorithm: "EdDSA"  # Using Ed25519 for JWT
+  max_requests_per_minute: 100  # Increased for production
+  
+  # Audit & Logging
+  tamper_proof_logging: true
+  log_all_security_events: true
+  verify_log_integrity_on_startup: true
+  log_retention_days: 90
+  
+  # Agent Security
+  verify_agent_integrity: true
+  enable_anti_debugging: true
+  check_integrity_interval_seconds: 1800  # 30 minutes
+  
+  # Performance
+  isolation_forest_contamination: 0.001  # Stricter anomaly detection
+  event_buffer_size: 1000  # Increased buffer
+  collection_interval_seconds: 10  # More frequent collection
+  max_model_versions: 10
+  
+  # File Security
+  secure_delete_temp_files: true
+  file_permissions_mask: 0o077  # Restrictive permissions
+  
+# Network Configuration
+network:
+  coordinator_url: "https://coordinator.example.com:8443"
+  connect_timeout_seconds: 30
+  read_timeout_seconds: 60
+  max_retries: 3
+  retry_backoff_factor: 2.0
+  
+# Paths (use absolute paths in production)
+paths:
+  data_directory: "./data"
+  log_directory: "./data/logs"
+  model_directory: "./data/models"
+  cert_directory: "./data/certs"
+  key_directory: "./data/keys"
+  temp_directory: "./data/temp"
+
+# Monitoring
+monitoring:
+  enable_metrics: true
+  metrics_port: 9090
+  health_check_port: 8080
+  log_level: "INFO"  # Use "DEBUG" for troubleshooting only

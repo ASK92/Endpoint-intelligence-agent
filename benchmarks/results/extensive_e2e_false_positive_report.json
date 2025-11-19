@@ -1,0 +1,422 @@
+{
+  "by_category": {
+    "Office Productivity": {
+      "total": 3008,
+      "flagged": 17,
+      "fp_rate": 0.005651595744680851
+    },
+    "Web Browsing": {
+      "total": 2490,
+      "flagged": 23,
+      "fp_rate": 0.009236947791164659
+    },
+    "System Administration": {
+      "total": 1500,
+      "flagged": 11,
+      "fp_rate": 0.007333333333333333
+    },
+    "Development Tools": {
+      "total": 1008,
+      "flagged": 11,
+      "fp_rate": 0.010912698412698412
+    },
+    "Communication": {
+      "total": 992,
+      "flagged": 6,
+      "fp_rate": 0.006048387096774193
+    },
+    "Media & Entertainment": {
+      "total": 992,
+      "flagged": 6,
+      "fp_rate": 0.006048387096774193
+    }
+  },
+  "false_positives": [],
+  "summary": {
+    "total_operations": 9990,
+    "false_positives": 74,
+    "fp_rate": 0.007407407407407408,
+    "rating": "\u2b50\u2b50\u2b50 GOOD (Acceptable)",
+    "verdict": "READY WITH TUNING",
+    "throughput_ops_per_sec": 1319.3251214684062,
+    "test_duration_sec": 7.5720531940460205
+  },
+  "false_positive_details": [
+    {
+      "operation": "WINWORD.EXE: Auto-save",
+      "category": "Office Productivity",
+      "event": "{'type': 'file_operation', 'process': 'WINWORD.EXE', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 4.420434629813516, 'memory_mb': 330.2411821675181, 'network_connections': 1, 'file_operations': 41}"
+    },
+    {
+      "operation": "EXCEL.EXE: Document open",
+      "category": "Office Productivity",
+      "event": "{'type': 'file_operation', 'process': 'EXCEL.EXE', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 5.6510431590495465, 'memory_mb': 240.63817874205085, 'network_connections': 4, 'file_operations': 33}"
+    },
+    {
+      "operation": "POWERPNT.EXE: Document open",
+      "category": "Office Productivity",
+      "event": "{'type': 'file_operation', 'process': 'POWERPNT.EXE', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 5.262207751252285, 'memory_mb': 159.86189765400928, 'network_connections': 1, 'file_operations': 44}"
+    },
+    {
+      "operation": "POWERPNT.EXE: Email send",
+      "category": "Office Productivity",
+      "event": "{'type': 'file_operation', 'process': 'POWERPNT.EXE', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 3.114587030718068, 'memory_mb': 148.58441069595483, 'network_connections': 4, 'file_operations': 20}"
+    },
+    {
+      "operation": "OUTLOOK.EXE: Document open",
+      "category": "Office Productivity",
+      "event": "{'type': 'file_operation', 'process': 'OUTLOOK.EXE', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 1.251484576623365, 'memory_mb': 311.7292202367735, 'network_connections': 1, 'file_operations': 25}"
+    },
+    {
+      "operation": "OUTLOOK.EXE: Email send",
+      "category": "Office Productivity",
+      "event": "{'type': 'file_operation', 'process': 'OUTLOOK.EXE', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 4.601708135492696, 'memory_mb': 376.00471020775956, 'network_connections': 3, 'file_operations': 24}"
+    },
+    {
+      "operation": "OUTLOOK.EXE: Spell check",
+      "category": "Office Productivity",
+      "event": "{'type': 'file_operation', 'process': 'OUTLOOK.EXE', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 2.8404274860199727, 'memory_mb': 302.6592392211663, 'network_connections': 3, 'file_operations': 48}"
+    },
+    {
+      "operation": "OUTLOOK.EXE: Template load",
+      "category": "Office Productivity",
+      "event": "{'type': 'file_operation', 'process': 'OUTLOOK.EXE', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 2.212712453543752, 'memory_mb': 362.6227219529533, 'network_connections': 2, 'file_operations': 13}"
+    },
+    {
+      "operation": "AcroRd32.exe: Email receive",
+      "category": "Office Productivity",
+      "event": "{'type': 'file_operation', 'process': 'AcroRd32.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 5.6619648943355525, 'memory_mb': 131.57363205329506, 'network_connections': 2, 'file_operations': 28}"
+    },
+    {
+      "operation": "notepad++.exe: Document open",
+      "category": "Office Productivity",
+      "event": "{'type': 'file_operation', 'process': 'notepad++.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 4.319530663245469, 'memory_mb': 260.05230467672857, 'network_connections': 3, 'file_operations': 19}"
+    },
+    {
+      "operation": "notepad++.exe: Email receive",
+      "category": "Office Productivity",
+      "event": "{'type': 'file_operation', 'process': 'notepad++.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 3.1712266535500073, 'memory_mb': 142.24055521548928, 'network_connections': 1, 'file_operations': 22}"
+    },
+    {
+      "operation": "soffice.bin: Document open",
+      "category": "Office Productivity",
+      "event": "{'type': 'file_operation', 'process': 'soffice.bin', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 8.54638355491176, 'memory_mb': 113.04958693760247, 'network_connections': 0, 'file_operations': 28}"
+    },
+    {
+      "operation": "soffice.bin: Email send",
+      "category": "Office Productivity",
+      "event": "{'type': 'file_operation', 'process': 'soffice.bin', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 6.05597462752452, 'memory_mb': 193.4068207518524, 'network_connections': 3, 'file_operations': 28}"
+    },
+    {
+      "operation": "chrome.exe --app=docs.google.com: Document save",
+      "category": "Office Productivity",
+      "event": "{'type': 'network_connection', 'process': 'chrome.exe --app=docs.google.com', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.162.202:443', 'cpu_percent': 12.618970756881957, 'memory_mb': 503.9348722026735, 'network_connections': 33, 'file_operations': 13}"
+    },
+    {
+      "operation": "chrome.exe --app=docs.google.com: Email send",
+      "category": "Office Productivity",
+      "event": "{'type': 'network_connection', 'process': 'chrome.exe --app=docs.google.com', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.161.238:443', 'cpu_percent': 13.755947702863834, 'memory_mb': 264.19407095129054, 'network_connections': 45, 'file_operations': 5}"
+    },
+    {
+      "operation": "chrome.exe --app=docs.google.com: Spell check",
+      "category": "Office Productivity",
+      "event": "{'type': 'network_connection', 'process': 'chrome.exe --app=docs.google.com', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.246.128:443', 'cpu_percent': 4.733950115993615, 'memory_mb': 410.02743211905585, 'network_connections': 35, 'file_operations': 9}"
+    },
+    {
+      "operation": "chrome.exe --app=docs.google.com: Template load",
+      "category": "Office Productivity",
+      "event": "{'type': 'network_connection', 'process': 'chrome.exe --app=docs.google.com', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.11.199:443', 'cpu_percent': 7.839753624897559, 'memory_mb': 370.5987310650555, 'network_connections': 31, 'file_operations': 10}"
+    },
+    {
+      "operation": "chrome.exe: Tab open",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'chrome.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.11.91:443', 'cpu_percent': 5.200536034650819, 'memory_mb': 272.05384144003153, 'network_connections': 24, 'file_operations': 14}"
+    },
+    {
+      "operation": "chrome.exe: Tab close",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'chrome.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.118.193:443', 'cpu_percent': 8.01528887836746, 'memory_mb': 476.3193179329139, 'network_connections': 22, 'file_operations': 13}"
+    },
+    {
+      "operation": "chrome.exe: Download file",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'chrome.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.118.128:443', 'cpu_percent': 8.794210340230805, 'memory_mb': 527.8381023139732, 'network_connections': 30, 'file_operations': 9}"
+    },
+    {
+      "operation": "chrome.exe: Form submit",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'chrome.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.6.78:443', 'cpu_percent': 10.693430689114656, 'memory_mb': 376.35658589012803, 'network_connections': 16, 'file_operations': 8}"
+    },
+    {
+      "operation": "chrome.exe: JavaScript execute",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'chrome.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.216.250:443', 'cpu_percent': 14.360191291364398, 'memory_mb': 450.7366252374344, 'network_connections': 14, 'file_operations': 6}"
+    },
+    {
+      "operation": "chrome.exe: Cache update",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'chrome.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.3.222:443', 'cpu_percent': 6.772431923597214, 'memory_mb': 472.12119876734124, 'network_connections': 21, 'file_operations': 5}"
+    },
+    {
+      "operation": "chrome.exe: Extension update",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'chrome.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.158.88:443', 'cpu_percent': 7.652480899798781, 'memory_mb': 318.48959059144454, 'network_connections': 17, 'file_operations': 12}"
+    },
+    {
+      "operation": "chrome.exe: Video play",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'chrome.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.68.156:443', 'cpu_percent': 2.7068272279300833, 'memory_mb': 493.61447452456355, 'network_connections': 29, 'file_operations': 9}"
+    },
+    {
+      "operation": "firefox.exe: Page load",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'firefox.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.20.118:443', 'cpu_percent': 9.208609695656207, 'memory_mb': 616.3583198798549, 'network_connections': 38, 'file_operations': 7}"
+    },
+    {
+      "operation": "firefox.exe: Tab open",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'firefox.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.216.120:443', 'cpu_percent': 8.148071681181662, 'memory_mb': 616.1213387327339, 'network_connections': 25, 'file_operations': 10}"
+    },
+    {
+      "operation": "firefox.exe: Download file",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'firefox.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.29.197:443', 'cpu_percent': 7.8596957835837475, 'memory_mb': 350.1064087886419, 'network_connections': 12, 'file_operations': 12}"
+    },
+    {
+      "operation": "firefox.exe: Form submit",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'firefox.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.121.83:443', 'cpu_percent': 12.688063343191711, 'memory_mb': 543.1507716946383, 'network_connections': 48, 'file_operations': 5}"
+    },
+    {
+      "operation": "firefox.exe: JavaScript execute",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'firefox.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.10.149:443', 'cpu_percent': 14.974611404869897, 'memory_mb': 430.49462522974477, 'network_connections': 35, 'file_operations': 9}"
+    },
+    {
+      "operation": "firefox.exe: Cookie write",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'firefox.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.190.146:443', 'cpu_percent': 3.8502132268207028, 'memory_mb': 754.4064874550093, 'network_connections': 43, 'file_operations': 5}"
+    },
+    {
+      "operation": "firefox.exe: Cache update",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'firefox.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.53.225:443', 'cpu_percent': 13.272718573397976, 'memory_mb': 483.9601872634741, 'network_connections': 10, 'file_operations': 10}"
+    },
+    {
+      "operation": "msedge.exe: Page load",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'msedge.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.86.151:443', 'cpu_percent': 9.719713730149538, 'memory_mb': 342.6440183256965, 'network_connections': 40, 'file_operations': 9}"
+    },
+    {
+      "operation": "msedge.exe: Page load",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'msedge.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.230.14:443', 'cpu_percent': 4.310521394198107, 'memory_mb': 427.3227291504113, 'network_connections': 21, 'file_operations': 5}"
+    },
+    {
+      "operation": "msedge.exe: Tab open",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'msedge.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.116.40:443', 'cpu_percent': 8.82066290397276, 'memory_mb': 399.82917988590015, 'network_connections': 36, 'file_operations': 14}"
+    },
+    {
+      "operation": "msedge.exe: Tab close",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'msedge.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.58.248:443', 'cpu_percent': 6.230968719331528, 'memory_mb': 624.6380614157928, 'network_connections': 36, 'file_operations': 5}"
+    },
+    {
+      "operation": "msedge.exe: Form submit",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'msedge.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.252.215:443', 'cpu_percent': 2.810841024548939, 'memory_mb': 361.0814773224424, 'network_connections': 16, 'file_operations': 12}"
+    },
+    {
+      "operation": "msedge.exe: JavaScript execute",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'msedge.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.35.184:443', 'cpu_percent': 8.332557652642848, 'memory_mb': 299.27465408106866, 'network_connections': 11, 'file_operations': 7}"
+    },
+    {
+      "operation": "msedge.exe: Cookie write",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'msedge.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.233.59:443', 'cpu_percent': 3.290851013849764, 'memory_mb': 739.3815483606577, 'network_connections': 11, 'file_operations': 11}"
+    },
+    {
+      "operation": "msedge.exe: Cache update",
+      "category": "Web Browsing",
+      "event": "{'type': 'network_connection', 'process': 'msedge.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '93.184.151.115:443', 'cpu_percent': 10.225909910060903, 'memory_mb': 451.65720729060126, 'network_connections': 36, 'file_operations': 14}"
+    },
+    {
+      "operation": "svchost.exe: Windows service",
+      "category": "System Administration",
+      "event": "{'type': 'process_execution', 'process': 'svchost.exe', 'user': 'NT AUTHORITY\\\\SYSTEM', 'remote_addr': '', 'cpu_percent': 1.3637135501351907, 'memory_mb': 259.71495207180845, 'network_connections': 1, 'file_operations': 28}"
+    },
+    {
+      "operation": "svchost.exe: Windows service",
+      "category": "System Administration",
+      "event": "{'type': 'process_execution', 'process': 'svchost.exe', 'user': 'NT AUTHORITY\\\\SYSTEM', 'remote_addr': '', 'cpu_percent': 6.496132212590186, 'memory_mb': 20.234698773436293, 'network_connections': 4, 'file_operations': 14}"
+    },
+    {
+      "operation": "TrustedInstaller.exe: Windows Update",
+      "category": "System Administration",
+      "event": "{'type': 'process_execution', 'process': 'TrustedInstaller.exe', 'user': 'NT AUTHORITY\\\\SYSTEM', 'remote_addr': '', 'cpu_percent': 5.042656777886919, 'memory_mb': 211.45544534284014, 'network_connections': 2, 'file_operations': 22}"
+    },
+    {
+      "operation": "TrustedInstaller.exe: Windows Update",
+      "category": "System Administration",
+      "event": "{'type': 'process_execution', 'process': 'TrustedInstaller.exe', 'user': 'NT AUTHORITY\\\\SYSTEM', 'remote_addr': '', 'cpu_percent': 2.975778933296665, 'memory_mb': 272.9903537692138, 'network_connections': 1, 'file_operations': 10}"
+    },
+    {
+      "operation": "taskmgr.exe: Task Manager",
+      "category": "System Administration",
+      "event": "{'type': 'process_execution', 'process': 'taskmgr.exe', 'user': 'NT AUTHORITY\\\\SYSTEM', 'remote_addr': '', 'cpu_percent': 5.618120687720756, 'memory_mb': 288.0463070962663, 'network_connections': 4, 'file_operations': 23}"
+    },
+    {
+      "operation": "mmc.exe: Management console",
+      "category": "System Administration",
+      "event": "{'type': 'process_execution', 'process': 'mmc.exe', 'user': 'NT AUTHORITY\\\\SYSTEM', 'remote_addr': '', 'cpu_percent': 4.123780837627432, 'memory_mb': 294.3787778272832, 'network_connections': 0, 'file_operations': 25}"
+    },
+    {
+      "operation": "powershell.exe: Admin script",
+      "category": "System Administration",
+      "event": "{'type': 'process_execution', 'process': 'powershell.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 7.129964455015937, 'memory_mb': 133.35067973402442, 'network_connections': 1, 'file_operations': 11}"
+    },
+    {
+      "operation": "cmd.exe: Batch file",
+      "category": "System Administration",
+      "event": "{'type': 'process_execution', 'process': 'cmd.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 3.0405671717976537, 'memory_mb': 110.59633568579173, 'network_connections': 0, 'file_operations': 18}"
+    },
+    {
+      "operation": "vssvc.exe: Shadow copy",
+      "category": "System Administration",
+      "event": "{'type': 'process_execution', 'process': 'vssvc.exe', 'user': 'NT AUTHORITY\\\\SYSTEM', 'remote_addr': '', 'cpu_percent': 13.889588149614188, 'memory_mb': 299.60492477051696, 'network_connections': 0, 'file_operations': 18}"
+    },
+    {
+      "operation": "SearchIndexer.exe: Windows Search",
+      "category": "System Administration",
+      "event": "{'type': 'process_execution', 'process': 'SearchIndexer.exe', 'user': 'NT AUTHORITY\\\\SYSTEM', 'remote_addr': '', 'cpu_percent': 0.7395641696198537, 'memory_mb': 259.0447664917739, 'network_connections': 3, 'file_operations': 25}"
+    },
+    {
+      "operation": "SearchIndexer.exe: Windows Search",
+      "category": "System Administration",
+      "event": "{'type': 'process_execution', 'process': 'SearchIndexer.exe', 'user': 'NT AUTHORITY\\\\SYSTEM', 'remote_addr': '', 'cpu_percent': 9.498161122653794, 'memory_mb': 198.68190122197376, 'network_connections': 1, 'file_operations': 24}"
+    },
+    {
+      "operation": "Code.exe: Compile",
+      "category": "Development Tools",
+      "event": "{'type': 'process_execution', 'process': 'Code.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 2.458605636914484, 'memory_mb': 172.01035487687633, 'network_connections': 9, 'file_operations': 14}"
+    },
+    {
+      "operation": "Code.exe: Install package",
+      "category": "Development Tools",
+      "event": "{'type': 'process_execution', 'process': 'Code.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 5.790768383638513, 'memory_mb': 59.60064590314913, 'network_connections': 5, 'file_operations': 2}"
+    },
+    {
+      "operation": "idea64.exe: Compile",
+      "category": "Development Tools",
+      "event": "{'type': 'process_execution', 'process': 'idea64.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 3.527566842313972, 'memory_mb': 206.240285578476, 'network_connections': 5, 'file_operations': 4}"
+    },
+    {
+      "operation": "pycharm64.exe: Compile",
+      "category": "Development Tools",
+      "event": "{'type': 'process_execution', 'process': 'pycharm64.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 4.947492422129049, 'memory_mb': 263.16180588422276, 'network_connections': 6, 'file_operations': 9}"
+    },
+    {
+      "operation": "git.exe: Compile",
+      "category": "Development Tools",
+      "event": "{'type': 'process_execution', 'process': 'git.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 5.584676308869874, 'memory_mb': 97.33668097252976, 'network_connections': 3, 'file_operations': 6}"
+    },
+    {
+      "operation": "git.exe: Build",
+      "category": "Development Tools",
+      "event": "{'type': 'process_execution', 'process': 'git.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 3.0250029191737107, 'memory_mb': 57.139574664232654, 'network_connections': 7, 'file_operations': 13}"
+    },
+    {
+      "operation": "docker.exe: Build",
+      "category": "Development Tools",
+      "event": "{'type': 'process_execution', 'process': 'docker.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 2.949835961908028, 'memory_mb': 247.2972016037647, 'network_connections': 3, 'file_operations': 18}"
+    },
+    {
+      "operation": "node.exe: Run",
+      "category": "Development Tools",
+      "event": "{'type': 'process_execution', 'process': 'node.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 4.137077540959854, 'memory_mb': 126.27400186132527, 'network_connections': 2, 'file_operations': 0}"
+    },
+    {
+      "operation": "python.exe: Debug",
+      "category": "Development Tools",
+      "event": "{'type': 'process_execution', 'process': 'python.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 9.368522197635173, 'memory_mb': 205.82906849352509, 'network_connections': 6, 'file_operations': 1}"
+    },
+    {
+      "operation": "java.exe: Compile",
+      "category": "Development Tools",
+      "event": "{'type': 'process_execution', 'process': 'java.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 1.6365800429535455, 'memory_mb': 157.0640320812984, 'network_connections': 8, 'file_operations': 11}"
+    },
+    {
+      "operation": "java.exe: Install package",
+      "category": "Development Tools",
+      "event": "{'type': 'process_execution', 'process': 'java.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 5.608023874620389, 'memory_mb': 242.0618407268864, 'network_connections': 7, 'file_operations': 0}"
+    },
+    {
+      "operation": "Teams.exe: Call start",
+      "category": "Communication",
+      "event": "{'type': 'process_execution', 'process': 'Teams.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 2.6860016648704037, 'memory_mb': 224.547553583647, 'network_connections': 8, 'file_operations': 10}"
+    },
+    {
+      "operation": "Teams.exe: Message send",
+      "category": "Communication",
+      "event": "{'type': 'process_execution', 'process': 'Teams.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 8.946766567436452, 'memory_mb': 165.79782668638472, 'network_connections': 2, 'file_operations': 16}"
+    },
+    {
+      "operation": "Teams.exe: Video access",
+      "category": "Communication",
+      "event": "{'type': 'process_execution', 'process': 'Teams.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 5.419212459891797, 'memory_mb': 104.86829559896, 'network_connections': 2, 'file_operations': 2}"
+    },
+    {
+      "operation": "slack.exe: File send",
+      "category": "Communication",
+      "event": "{'type': 'process_execution', 'process': 'slack.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 5.957095904875828, 'memory_mb': 172.00547002595619, 'network_connections': 6, 'file_operations': 18}"
+    },
+    {
+      "operation": "Discord.exe: Call start",
+      "category": "Communication",
+      "event": "{'type': 'process_execution', 'process': 'Discord.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 2.415731614111329, 'memory_mb': 161.85361462677406, 'network_connections': 4, 'file_operations': 11}"
+    },
+    {
+      "operation": "Discord.exe: Call end",
+      "category": "Communication",
+      "event": "{'type': 'process_execution', 'process': 'Discord.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 9.549646224128416, 'memory_mb': 230.8194195601923, 'network_connections': 2, 'file_operations': 1}"
+    },
+    {
+      "operation": "vlc.exe: Open file",
+      "category": "Media & Entertainment",
+      "event": "{'type': 'process_execution', 'process': 'vlc.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 4.013179101866325, 'memory_mb': 127.60424733740362, 'network_connections': 3, 'file_operations': 18}"
+    },
+    {
+      "operation": "vlc.exe: Export",
+      "category": "Media & Entertainment",
+      "event": "{'type': 'process_execution', 'process': 'vlc.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 2.9066518237892662, 'memory_mb': 218.0543399315909, 'network_connections': 2, 'file_operations': 19}"
+    },
+    {
+      "operation": "Spotify.exe: Play",
+      "category": "Media & Entertainment",
+      "event": "{'type': 'process_execution', 'process': 'Spotify.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 6.580706167491829, 'memory_mb': 80.37853264861803, 'network_connections': 5, 'file_operations': 16}"
+    },
+    {
+      "operation": "Spotify.exe: Edit",
+      "category": "Media & Entertainment",
+      "event": "{'type': 'process_execution', 'process': 'Spotify.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 4.465121034971993, 'memory_mb': 254.28815230747156, 'network_connections': 1, 'file_operations': 3}"
+    },
+    {
+      "operation": "Steam.exe: Render",
+      "category": "Media & Entertainment",
+      "event": "{'type': 'process_execution', 'process': 'Steam.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 3.126011435162602, 'memory_mb': 69.06390477080942, 'network_connections': 8, 'file_operations': 14}"
+    },
+    {
+      "operation": "photoshop.exe: Play",
+      "category": "Media & Entertainment",
+      "event": "{'type': 'process_execution', 'process': 'photoshop.exe', 'user': 'DOMAIN\\\\user', 'remote_addr': '', 'cpu_percent': 7.099999080729264, 'memory_mb': 73.76106100635572, 'network_connections': 6, 'file_operations': 7}"
+    }
+  ],
+  "edge_cases": {
+    "total": 1250,
+    "flagged": 5,
+    "fp_rate": 0.004,
+    "rating": "\u2b50\u2b50\u2b50\u2b50\u2b50 EXCELLENT"
+  }
+}

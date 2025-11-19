@@ -1,0 +1,260 @@
+{
+  "timestamp": "2025-10-23T04:44:08.229341",
+  "tests_passed": 50,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "details": [
+    {
+      "name": "K8s config valid: Namespace configuration",
+      "status": "PASS",
+      "details": "1 resources"
+    },
+    {
+      "name": "K8s config valid: PostgreSQL StatefulSet",
+      "status": "PASS",
+      "details": "2 resources"
+    },
+    {
+      "name": "K8s config valid: Dashboard API Deployment",
+      "status": "PASS",
+      "details": "2 resources"
+    },
+    {
+      "name": "K8s config valid: Network policies",
+      "status": "PASS",
+      "details": "3 resources"
+    },
+    {
+      "name": "K8s config valid: Ingress configuration",
+      "status": "PASS",
+      "details": "1 resources"
+    },
+    {
+      "name": "PostgreSQL has security context",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "PostgreSQL has resource limits",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "PostgreSQL has volume claims",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Dashboard has multiple replicas",
+      "status": "PASS",
+      "details": "3 replicas"
+    },
+    {
+      "name": "Dashboard has liveness probe",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Dashboard has readiness probe",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Dashboard has security context",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Dashboard runs as non-root",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Dashboard has read-only filesystem",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Dashboard has resource limits",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Dashboard has required env vars",
+      "status": "PASS",
+      "details": "Found: JWT_SECRET, DATABASE_URL, REDIS_URL, MASTER_ENCRYPTION_KEY"
+    },
+    {
+      "name": "Script exists: Admin user creation script",
+      "status": "PASS",
+      "details": "scripts/create_admin.py"
+    },
+    {
+      "name": "Script valid Python: Admin user creation script",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Script exists: Production deployment script",
+      "status": "PASS",
+      "details": "scripts/deploy_production.py"
+    },
+    {
+      "name": "Script valid Python: Production deployment script",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Script exists: Security hardening script",
+      "status": "PASS",
+      "details": "scripts/security_hardening.py"
+    },
+    {
+      "name": "Script valid Python: Security hardening script",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Script exists: OWASP ZAP scan script",
+      "status": "PASS",
+      "details": "tests/security/test_owaspzap_scan.sh"
+    },
+    {
+      "name": "Script has shebang: OWASP ZAP scan script",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Import FastAPI application",
+      "status": "PASS",
+      "details": "dashboard.api"
+    },
+    {
+      "name": "Import Encrypted storage",
+      "status": "PASS",
+      "details": "dashboard.encrypted_storage"
+    },
+    {
+      "name": "Import Audit logger",
+      "status": "PASS",
+      "details": "dashboard.audit_logger"
+    },
+    {
+      "name": "Import Access control",
+      "status": "PASS",
+      "details": "dashboard.access_control"
+    },
+    {
+      "name": "Import Dashboard aggregator",
+      "status": "PASS",
+      "details": "dashboard.aggregator"
+    },
+    {
+      "name": "API app initialization",
+      "status": "PASS",
+      "details": "App: Anomaly Dashboard API"
+    },
+    {
+      "name": "API has CORS middleware",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "API has routes",
+      "status": "PASS",
+      "details": "6 routes"
+    },
+    {
+      "name": "EncryptedStorage initialization",
+      "status": "PASS",
+      "details": "Instance created"
+    },
+    {
+      "name": "EncryptedStorage has master_key",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "EncryptedStorage has retention_days",
+      "status": "PASS",
+      "details": "90 days"
+    },
+    {
+      "name": "AuditLogger initialization",
+      "status": "PASS",
+      "details": "Instance created"
+    },
+    {
+      "name": "AuditLogger has signing_key",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "AuditLogger has db pool",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Config valid YAML: Main configuration",
+      "status": "PASS",
+      "details": "1 settings"
+    },
+    {
+      "name": "Config valid YAML: Production configuration",
+      "status": "PASS",
+      "details": "4 settings"
+    },
+    {
+      "name": "Network policies defined",
+      "status": "PASS",
+      "details": "3 policies"
+    },
+    {
+      "name": "Has default deny-all policy",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Ingress has TLS configuration",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Ingress TLS has secret",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Ingress TLS has hosts",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "create_admin.py imports successfully",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "create_admin.py has main()",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "create_admin.py has create_admin_user()",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "create_admin.py has initialize_database_schema()",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "API has health endpoint",
+      "status": "PASS",
+      "details": "Found: ['/api/v1/health']"
+    }
+  ],
+  "overall_status": "PASS",
+  "pass_rate": 100.0
+}

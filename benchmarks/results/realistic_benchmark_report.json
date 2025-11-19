@@ -1,0 +1,47 @@
+{
+  "process_attacks": {
+    "scenarios_tested": 10,
+    "detected": 10,
+    "detection_rate": 1.0,
+    "avg_confidence": 0.8686633044259594,
+    "avg_detection_time_ms": 0.0,
+    "rating": "\u2b50\u2b50\u2b50\u2b50\u2b50 EXCELLENT"
+  },
+  "network_attacks": {
+    "scenarios_tested": 8,
+    "detected": 8,
+    "detection_rate": 1.0,
+    "avg_confidence": 0.8676722929639182,
+    "rating": "\u2b50\u2b50\u2b50\u2b50\u2b50 EXCELLENT"
+  },
+  "file_attacks": {
+    "scenarios_tested": 6,
+    "detected": 6,
+    "detection_rate": 1.0,
+    "avg_confidence": 0.8176982455163437,
+    "rating": "\u2b50\u2b50\u2b50\u2b50 VERY GOOD"
+  },
+  "behavioral_anomalies": {
+    "scenarios_tested": 6,
+    "detected": 6,
+    "detection_rate": 1.0,
+    "avg_confidence": 0.9296589354927605,
+    "rating": "\u2b50\u2b50\u2b50\u2b50\u2b50 EXCELLENT (Industry Leading)"
+  },
+  "summary": {
+    "overall_detection_rate": 1.0,
+    "overall_rating": "\u2b50\u2b50\u2b50\u2b50\u2b50 EXCELLENT",
+    "strengths": [
+      "Behavioral ML Detection",
+      "Graph Correlation",
+      "Honeypot Detection",
+      "Privacy-Preserving",
+      "On-Premise"
+    ],
+    "improvements_needed": [
+      "Memory-based attacks",
+      "Registry persistence",
+      "Fileless malware"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "timestamp": 0.0,
+    "cpu_percent": 0.0,
+    "ram_mb": 40.515625,
+    "ram_percent": 0.12686296341461475,
+    "threads": 32,
+    "handles": 325,
+    "io_read_mb": 6.92441463470459,
+    "io_write_mb": 0.0
+  },
+  {
+    "timestamp": 60.00371551513672,
+    "cpu_percent": 0.0,
+    "ram_mb": 40.45703125,
+    "ram_percent": 0.126679494030579,
+    "threads": 28,
+    "handles": 320,
+    "io_read_mb": 6.92441463470459,
+    "io_write_mb": 0.0
+  },
+  {
+    "timestamp": 120.01652240753174,
+    "cpu_percent": 0.0,
+    "ram_mb": 40.47265625,
+    "ram_percent": 0.12672841919965516,
+    "threads": 28,
+    "handles": 320,
+    "io_read_mb": 6.92441463470459,
+    "io_write_mb": 0.0
+  }
+]

@@ -1,0 +1,13 @@
+[pytest]
+# Benchmark configuration
+addopts = 
+    --benchmark-min-rounds=10
+    --benchmark-warmup=on
+    --benchmark-autosave
+    --benchmark-histogram
+
+# Test markers
+markers =
+    stress: Stress tests (deselect with '-m "not stress"')
+    benchmark: Performance benchmarks
+    slow: Slow running tests

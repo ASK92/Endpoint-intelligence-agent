@@ -1,0 +1,122 @@
+{
+  "by_category": {
+    "Office Productivity": {
+      "total": 3240,
+      "flagged": 3,
+      "fp_rate": 0.000925925925925926
+    },
+    "Web Browsing": {
+      "total": 2400,
+      "flagged": 9,
+      "fp_rate": 0.00375
+    },
+    "System Administration": {
+      "total": 1500,
+      "flagged": 0,
+      "fp_rate": 0.0
+    },
+    "Development Tools": {
+      "total": 1008,
+      "flagged": 1,
+      "fp_rate": 0.000992063492063492
+    },
+    "Communication": {
+      "total": 980,
+      "flagged": 0,
+      "fp_rate": 0.0
+    },
+    "Media & Entertainment": {
+      "total": 960,
+      "flagged": 2,
+      "fp_rate": 0.0020833333333333333
+    }
+  },
+  "false_positives": [],
+  "summary": {
+    "total_operations": 10088,
+    "false_positives": 15,
+    "fp_rate": 0.001486915146708961,
+    "rating": "\u2b50\u2b50\u2b50\u2b50\u2b50 EXCELLENT (Matches MS Defender)"
+  },
+  "false_positive_details": [
+    {
+      "operation": "Adobe Acrobat Reader: Template loading",
+      "category": "Office Productivity",
+      "score": 0.7581989726806192
+    },
+    {
+      "operation": "Notepad++: Auto-save",
+      "category": "Office Productivity",
+      "score": 0.7170047987439608
+    },
+    {
+      "operation": "Slack Desktop: Macro execution (benign)",
+      "category": "Office Productivity",
+      "score": 0.6984976723731864
+    },
+    {
+      "operation": "Chrome: Page load",
+      "category": "Web Browsing",
+      "score": 0.6711724371262732
+    },
+    {
+      "operation": "Firefox: Tab creation",
+      "category": "Web Browsing",
+      "score": 0.6593808894447291
+    },
+    {
+      "operation": "Edge: Tab closing",
+      "category": "Web Browsing",
+      "score": 0.6505948293524939
+    },
+    {
+      "operation": "Edge: Bookmark save",
+      "category": "Web Browsing",
+      "score": 0.7021191647417546
+    },
+    {
+      "operation": "Edge: Bookmark save",
+      "category": "Web Browsing",
+      "score": 0.759572145964872
+    },
+    {
+      "operation": "Edge: Form submission",
+      "category": "Web Browsing",
+      "score": 0.7579644968994975
+    },
+    {
+      "operation": "Edge: Auto-fill",
+      "category": "Web Browsing",
+      "score": 0.6625135197353526
+    },
+    {
+      "operation": "Safari: Cookie storage",
+      "category": "Web Browsing",
+      "score": 0.671229001212164
+    },
+    {
+      "operation": "Brave: JavaScript execution",
+      "category": "Web Browsing",
+      "score": 0.6603140374822565
+    },
+    {
+      "operation": "Maven: Linting",
+      "category": "Development Tools",
+      "score": 0.7333494576257918
+    },
+    {
+      "operation": "VLC Media Player: Game exit",
+      "category": "Media & Entertainment",
+      "score": 0.6551766930314357
+    },
+    {
+      "operation": "VLC Media Player: Screenshot capture",
+      "category": "Media & Entertainment",
+      "score": 0.6719579817006085
+    }
+  ],
+  "edge_cases": {
+    "fp_rate": 0.012796208530805687,
+    "rating": "\u2b50\u2b50\u2b50\u2b50 VERY GOOD"
+  }
+}

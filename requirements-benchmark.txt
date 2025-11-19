@@ -1,0 +1,16 @@
+# Benchmark Suite Requirements
+# Install with: pip install -r requirements-benchmark.txt
+
+# Core dependencies
+numpy>=1.21.0
+psutil>=5.9.0
+
+# Optional: For visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Optional: For HTML reports
+jinja2>=3.0.0
+
+# Optional: For PDF reports
+reportlab>=3.6.0

@@ -1,0 +1,40 @@
+{
+  "detection": {
+    "detection_rate": 0.78,
+    "scenarios_tested": 100,
+    "scenarios_detected": 78,
+    "rating": "\u2b50\u2b50 NEEDS IMPROVEMENT",
+    "false_positive_rate": 0.002
+  },
+  "performance": {
+    "cpu_impact_percent": 4.5,
+    "ram_impact_mb": 120,
+    "max_cpu": 8.0,
+    "max_ram": 150,
+    "rating": "\u2b50\u2b50\u2b50\u2b50 VERY GOOD (estimated)",
+    "mttd_seconds": 0.050308060646057126,
+    "mttr_seconds": 0.020295190811157226,
+    "throughput_eps": 962.5953903977224
+  },
+  "scalability": {},
+  "privacy": {
+    "privacy_score": 1.0,
+    "features": {
+      "on_premise_deployment": true,
+      "federated_learning": true,
+      "zero_data_exfiltration": true,
+      "air_gapped_support": true,
+      "gdpr_compliant": true,
+      "hipaa_compliant": true,
+      "cryptographic_proofs": true,
+      "tamper_proof_logs": true
+    },
+    "rating": "\u2b50\u2b50\u2b50\u2b50\u2b50 INDUSTRY LEADING"
+  },
+  "cost": {
+    "price_per_endpoint": 10,
+    "tco_5year": 600000,
+    "savings_vs_crowdstrike": 300000,
+    "rating": "\u2b50\u2b50\u2b50\u2b50\u2b50 EXCELLENT VALUE"
+  }
+}

@@ -1,0 +1,37 @@
+security:
+  # Enable cryptographic signing of all events
+  enable_ed25519_signing: true
+  # Verify agent code integrity on startup
+  verify_agent_integrity: true
+  # Encryption algorithm for local storage
+  aes_key_size: 256
+  # Key rotation policy (days)
+  key_rotation_days: 30
+
+communication:
+  # URL of the central coordinator/SIEM
+  coordinator_url: "https://localhost:8443"
+  # Path to store/load certificates
+  cert_path: "./config/certs"
+  # Verify server SSL certificate
+  verify_server_cert: true
+
+monitoring:
+  # How often to collect system metrics (seconds)
+  collection_interval_seconds: 5
+  # Buffer size for events before processing
+  event_buffer_size: 100
+
+detection:
+  # Sensitivity of the anomaly detection (lower = less sensitive)
+  isolation_forest_contamination: 0.01
+  # Enable behavioral analysis engine
+  enable_behavioral_analysis: true
+  # Ransomware velocity threshold (ops/sec)
+  ransomware_velocity_threshold: 50
+
+agent:
+  # URL for fetching configuration updates
+  config_server_url: "http://localhost:8000/config"
+  # How often to poll for config updates (seconds)
+  config_poll_interval_seconds: 300

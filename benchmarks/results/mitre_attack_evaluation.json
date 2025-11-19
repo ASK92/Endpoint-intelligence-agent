@@ -1,0 +1,175 @@
+{
+  "by_tactic": {
+    "Collection": {
+      "total": 3,
+      "detected": 2,
+      "detection_rate": 0.6666666666666665,
+      "rating": "\u2b50\u2b50"
+    },
+    "Command and Control": {
+      "total": 3,
+      "detected": 3,
+      "detection_rate": 1.0,
+      "rating": "\u2b50\u2b50\u2b50\u2b50\u2b50"
+    },
+    "Credential Access": {
+      "total": 3,
+      "detected": 2,
+      "detection_rate": 0.6666666666666665,
+      "rating": "\u2b50\u2b50"
+    },
+    "Defense Evasion": {
+      "total": 5,
+      "detected": 3,
+      "detection_rate": 0.6,
+      "rating": "\u2b50\u2b50"
+    },
+    "Discovery": {
+      "total": 3,
+      "detected": 2,
+      "detection_rate": 0.6666666666666665,
+      "rating": "\u2b50\u2b50"
+    },
+    "Execution": {
+      "total": 5,
+      "detected": 5,
+      "detection_rate": 1.0,
+      "rating": "\u2b50\u2b50\u2b50\u2b50\u2b50"
+    },
+    "Exfiltration": {
+      "total": 2,
+      "detected": 2,
+      "detection_rate": 1.0,
+      "rating": "\u2b50\u2b50\u2b50\u2b50\u2b50"
+    },
+    "Impact": {
+      "total": 3,
+      "detected": 3,
+      "detection_rate": 1.0,
+      "rating": "\u2b50\u2b50\u2b50\u2b50\u2b50"
+    },
+    "Initial Access": {
+      "total": 3,
+      "detected": 1,
+      "detection_rate": 0.33333333333333326,
+      "rating": "\u2b50"
+    },
+    "Lateral Movement": {
+      "total": 3,
+      "detected": 2,
+      "detection_rate": 0.6666666666666665,
+      "rating": "\u2b50\u2b50"
+    },
+    "Persistence": {
+      "total": 4,
+      "detected": 3,
+      "detection_rate": 0.75,
+      "rating": "\u2b50\u2b50\u2b50"
+    },
+    "Privilege Escalation": {
+      "total": 3,
+      "detected": 2,
+      "detection_rate": 0.6666666666666665,
+      "rating": "\u2b50\u2b50"
+    }
+  },
+  "by_detection_method": {},
+  "coverage_gaps": [
+    {
+      "reason": "Email filtering required (not endpoint capability)",
+      "technique_count": 1,
+      "techniques": [
+        {
+          "id": "T1566.001",
+          "name": "Phishing: Spearphishing Attachment",
+          "tactic": "Initial Access"
+        }
+      ]
+    },
+    {
+      "reason": "Network-level detection required",
+      "technique_count": 1,
+      "techniques": [
+        {
+          "id": "T1190",
+          "name": "Exploit Public-Facing Application",
+          "tactic": "Initial Access"
+        }
+      ]
+    },
+    {
+      "reason": "Registry monitoring not implemented (needs API hooks)",
+      "technique_count": 1,
+      "techniques": [
+        {
+          "id": "T1547.001",
+          "name": "Boot or Logon Autostart: Registry Run Keys",
+          "tactic": "Persistence"
+        }
+      ]
+    },
+    {
+      "reason": "Memory analysis required (needs kernel driver)",
+      "technique_count": 1,
+      "techniques": [
+        {
+          "id": "T1055",
+          "name": "Process Injection",
+          "tactic": "Privilege Escalation"
+        }
+      ]
+    },
+    {
+      "reason": "Requires memory analysis or behavioral heuristics",
+      "technique_count": 1,
+      "techniques": [
+        {
+          "id": "T1140",
+          "name": "Deobfuscate/Decode Files or Information",
+          "tactic": "Defense Evasion"
+        }
+      ]
+    },
+    {
+      "reason": "Memory protection monitoring required (needs kernel hooks)",
+      "technique_count": 1,
+      "techniques": [
+        {
+          "id": "T1003.001",
+          "name": "OS Credential Dumping: LSASS Memory",
+          "tactic": "Credential Access"
+        }
+      ]
+    },
+    {
+      "reason": "Requires deep Windows auth analysis",
+      "technique_count": 1,
+      "techniques": [
+        {
+          "id": "T1550",
+          "name": "Use Alternate Authentication Material",
+          "tactic": "Lateral Movement"
+        }
+      ]
+    },
+    {
+      "reason": "Requires API hooking or behavioral heuristics",
+      "technique_count": 1,
+      "techniques": [
+        {
+          "id": "T1113",
+          "name": "Screen Capture",
+          "tactic": "Collection"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_techniques": 40,
+    "detectable": 32,
+    "detected": 32,
+    "coverage_rate": 0.8,
+    "detection_rate": 0.8,
+    "rating": "\u2b50\u2b50\u2b50\u2b50 VERY GOOD"
+  }
+}

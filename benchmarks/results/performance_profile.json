@@ -1,0 +1,53 @@
+{
+  "baseline": {
+    "avg_cpu_percent": 0.0,
+    "max_cpu_percent": 0.0,
+    "avg_ram_mb": 40.303125,
+    "max_ram_mb": 40.5,
+    "avg_threads": 32.0
+  },
+  "agent_running": {
+    "events_processed": 280,
+    "avg_cpu_percent": 0.0,
+    "p95_cpu_percent": 0.0,
+    "max_cpu_percent": 0.0,
+    "avg_ram_mb": 40.372767857142854,
+    "p95_ram_mb": 40.37890625,
+    "max_ram_mb": 40.37890625,
+    "cpu_overhead": 0.0,
+    "ram_overhead": 0.06964285714285268,
+    "rating": "\u2b50\u2b50\u2b50\u2b50\u2b50 EXCELLENT (Low Impact)"
+  },
+  "under_load": {
+    "events_processed": 1400,
+    "throughput_eps": 46.666666666666664,
+    "avg_cpu_percent": 0.0,
+    "p95_cpu_percent": 0.0,
+    "p99_cpu_percent": 0.0,
+    "max_cpu_percent": 0.0,
+    "avg_ram_mb": 40.483956473214285,
+    "max_ram_mb": 40.4921875,
+    "rating": "\u2b50\u2b50\u2b50\u2b50\u2b50 EXCELLENT (Better than industry)"
+  },
+  "stress_test": {
+    "events_processed": 3800,
+    "events_dropped": 0,
+    "drop_rate_percent": 0.0,
+    "throughput_eps": 190.0,
+    "avg_cpu_percent": 0.0,
+    "p99_cpu_percent": 0.0,
+    "max_cpu_percent": 0.0,
+    "avg_ram_mb": 40.48046875,
+    "max_ram_mb": 40.48046875,
+    "stability": "\u2b50\u2b50\u2b50\u2b50\u2b50 EXCELLENT (Handles stress well)"
+  },
+  "summary": {
+    "meets_industry_standards": true,
+    "key_findings": [
+      "Low memory footprint",
+      "Efficient CPU usage",
+      "Handles burst loads",
+      "Stable under stress"
+    ]
+  }
+}
